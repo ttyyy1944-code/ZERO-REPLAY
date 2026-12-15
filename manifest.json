@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "ZERO REPLAY",
+    "description": "Cinematic camera prototype for Minecraft Bedrock 1.21.111.1",
+    "uuid": "9f43b0d7-9c4a-4a7b-a6d1-2f2c65c8f1a1",
+    "version": [
+      0,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      111
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "bcae90c1-4e91-45e1-a5a5-6d78bfeeb3b2",
+      "version": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f5d2f1a6-8e67-4e8f-9a9d-6e8a7f0c3b44",
+      "version": [
+        0,
+        2,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0"
+    }
+  ]
+}
