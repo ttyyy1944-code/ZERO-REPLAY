@@ -15,8 +15,7 @@ jobs:
       - name: Package Bedrock behavior pack
         run: |
           mkdir -p dist
-          cd pack
-          zip -r ../dist/ZERO_REPLAY.mcpack manifest.json scripts
+          zip -r dist/ZERO_REPLAY.mcpack manifest.json scripts
 
       - name: Upload MCpack
         uses: actions/upload-artifact@v4
