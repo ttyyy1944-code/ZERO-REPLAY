@@ -1,0 +1,26 @@
+name: Build ZERO REPLAY
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Package Bedrock behavior pack
+        run: |
+          mkdir -p dist
+          cd pack
+          zip -r ../dist/ZERO_REPLAY.mcpack manifest.json scripts
+
+      - name: Upload MCpack
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZERO_REPLAY-mcpack
+          path: dist/ZERO_REPLAY.mcpack
+          if-no-files-found: error
